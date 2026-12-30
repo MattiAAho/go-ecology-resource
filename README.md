@@ -379,6 +379,12 @@ whose seeds do not overlap any already used.
 
 ---
 
+## Note on the `ko` option
+
+No result uses a ko rule: a board position may recur. `run_one_game.py` has a `ko` option, off by default, which does not
+enforce the rule even when set: it compares the new board with the board just before the move, and these always differ.
+The exploratory script `density_sweep.py` sets `ko=True`; its games are played as if the option were off.
+
 ## Citation
 
 *(to be added on publication)*
